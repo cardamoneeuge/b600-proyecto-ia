@@ -226,9 +226,11 @@ Las transferencias, objetivos y avisos son **simulaciones**: no se realizan oper
 
 ## 10. Enlaces del proyecto
 
+
 ### Repositorio de GitHub
 
-Pendiente de crear y publicar. Añadir aquí la URL del repositorio independiente de la PEC 6 antes de la entrega.
+https://github.com/cardamoneeuge/b600-proyecto-ia
+
 
 ### Diseño de Figma - PEC 3
 
