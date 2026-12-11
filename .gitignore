@@ -1,0 +1,10 @@
+# Archivos de macOS
+.DS_Store
+__MACOSX/
+
+# Archivos temporales
+*.log
+
+# Dependencias y configuración local
+node_modules/
+.env
